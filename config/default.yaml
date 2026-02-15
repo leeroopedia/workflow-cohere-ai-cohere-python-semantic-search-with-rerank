@@ -1,0 +1,19 @@
+# Semantic Search with Rerank - Default Configuration
+
+# Embedding settings
+embedding:
+  model: "embed-english-v3.0"
+  input_type_document: "search_document"
+  input_type_query: "search_query"
+  batch_size: 96
+
+# Retrieval settings
+retrieval:
+  top_k: 25
+  similarity_metric: "cosine"
+
+# Reranking settings
+reranking:
+  model: "rerank-v3.5"
+  top_n: 5
+  max_tokens_per_doc: 4096
